@@ -1,0 +1,24 @@
+name: VulcanoCrates
+version: 1.0.0
+main: net.mathias.vulcanoCrates.VulcanoCratesPlugin
+api-version: "1.21"
+
+commands:
+  crate:
+    description: Crate System
+    usage: /crate help
+    permission: vulcanocrates.use
+  key:
+    description: Give crate keys
+    usage: /key give <type> [player] [amount]
+    permission: vulcanocrates.admin
+  cratekey:
+    description: Alias for /key
+    usage: /cratekey give <type> [player] [amount]
+    permission: vulcanocrates.admin
+
+permissions:
+  vulcanocrates.use:
+    default: true
+  vulcanocrates.admin:
+    default: op
